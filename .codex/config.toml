@@ -1,0 +1,9 @@
+
+[mcp_servers.bulletevade_unreal56]
+command = "C:/Program Files/nodejs/node.exe"
+args = ["C:/UnrealProject/BulletEvade/Saved/UnrealMCPInstall/source/mcp-server/dist/index.js"]
+
+[mcp_servers.bulletevade_unreal56.env]
+UNREAL_MCP_BRIDGE_PORT = "18765"
+UNREAL_MCP_EXPECT_PROJECT = "BulletEvade"
+UNREAL_MCP_PROFILE = "core"
